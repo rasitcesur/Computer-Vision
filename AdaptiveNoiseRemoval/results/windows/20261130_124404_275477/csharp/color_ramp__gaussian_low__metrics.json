@@ -1,0 +1,16 @@
+{
+  "engine": "csharp",
+  "median_elapsed_ms": 79.667300,
+  "warmup": 30,
+  "runs": 100,
+  "diagnostics": {
+    "estimated_global_sigma": 0.02084029,
+    "poisson_a": 0.00001391,
+    "gaussian_b": 0.00046767,
+    "baseline_autocorr_rho0": 0.00199872,
+    "impulse_pixel_ratio": 0.00750732,
+    "rollback_pixel_ratio": 0.77978516,
+    "iterations_executed": 2,
+    "elapsed_ms_last": 82.132100
+  }
+}

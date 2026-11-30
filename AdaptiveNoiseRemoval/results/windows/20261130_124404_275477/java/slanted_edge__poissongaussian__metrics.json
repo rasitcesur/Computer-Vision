@@ -1,0 +1,16 @@
+{
+  "engine": "java",
+  "median_elapsed_ms": 277.358100,
+  "warmup": 30,
+  "runs": 100,
+  "diagnostics": {
+    "estimated_global_sigma": 0.05597355,
+    "poisson_a": 0.00360774,
+    "gaussian_b": 0.00048118,
+    "baseline_autocorr_rho0": 0.10570592,
+    "impulse_pixel_ratio": 0.02355957,
+    "rollback_pixel_ratio": 0.50312805,
+    "iterations_executed": 2,
+    "elapsed_ms_last": 248.788400
+  }
+}

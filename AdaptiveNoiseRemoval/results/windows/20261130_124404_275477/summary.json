@@ -1,0 +1,11 @@
+{
+  "timestamp": "20261130_124404_275477",
+  "engines_built": [
+    "java",
+    "python",
+    "rust",
+    "csharp"
+  ],
+  "num_result_rows": 116,
+  "quick": false
+}

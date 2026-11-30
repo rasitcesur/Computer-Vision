@@ -1,0 +1,17 @@
+build/
+**/build/
+**/bin/
+**/obj/
+**/target/
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.dll
+*.obj
+*.class
+Python/anr_wrapper.cpp
+ANR_AllLanguages_TestResults_*.zip
+results/runs/
+
+ANR_NativeCPP_TestResults_*.zip

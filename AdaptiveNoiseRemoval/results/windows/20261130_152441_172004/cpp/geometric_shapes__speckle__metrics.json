@@ -1,0 +1,16 @@
+{
+  "engine": "cpp",
+  "median_elapsed_ms": 62.483300,
+  "warmup": 30,
+  "runs": 100,
+  "diagnostics": {
+    "estimated_global_sigma": 0.049430,
+    "poisson_a": 0.002429,
+    "gaussian_b": 0.000000,
+    "baseline_autocorr_rho0": 0.100473,
+    "impulse_pixel_ratio": 0.007095,
+    "rollback_pixel_ratio": 0.478333,
+    "iterations_executed": 2,
+    "elapsed_ms_last": 64.544100
+  }
+}

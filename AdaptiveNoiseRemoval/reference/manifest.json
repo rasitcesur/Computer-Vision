@@ -1,0 +1,121 @@
+{
+  "source": "ANR_AllLanguages_TestResults_20261130_124404_275477.zip",
+  "java_outputs": {
+    "color_ramp__gaussian_low": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__gaussian_low__denoised.ppm",
+      "sha256": "acc535252766380bf2b1b6c896011ced553aed22c52e8519bcac3e47360b70bd"
+    },
+    "color_ramp__gaussian_high": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__gaussian_high__denoised.ppm",
+      "sha256": "eb5e28892d1ecfdad25b110365fe3b5bdf8d10db841a8a593fa5e7d0b1fd33b9"
+    },
+    "color_ramp__saltpepper_low": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__saltpepper_low__denoised.ppm",
+      "sha256": "bdabc308f328db4176d34fab10ed82e0f599c5d2cfdadb4bae88d12914228fb4"
+    },
+    "color_ramp__saltpepper_high": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__saltpepper_high__denoised.ppm",
+      "sha256": "29757dd84cb2e1528a4dd2c3308a27a9e3288de7fc0ab0c5bb5ea51b3724fe79"
+    },
+    "color_ramp__poissongaussian": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__poissongaussian__denoised.ppm",
+      "sha256": "1b83d47657d506e02604ee3eb653a651d7a3848fba1a5c57b24f0fcd2fc6f320"
+    },
+    "color_ramp__speckle": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__speckle__denoised.ppm",
+      "sha256": "4c0dac7475d56bf91b0c1dd62b9223d2da3b74bfd8a9ef48b46ae91bd727abc8"
+    },
+    "color_ramp__mixed": {
+      "path": "results/windows/20261130_124404_275477/java/color_ramp__mixed__denoised.ppm",
+      "sha256": "be1d91035ec4c9cd005ed776a87bffc7826f3fdb542a2eab23731a95ed8a767f"
+    },
+    "fine_texture__gaussian_low": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__gaussian_low__denoised.ppm",
+      "sha256": "692a938956811f94666b0d704032a36e91432a060222e9f60f372d57843acab0"
+    },
+    "fine_texture__gaussian_high": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__gaussian_high__denoised.ppm",
+      "sha256": "b26d1b16854d43a5dac93e6402dd31135f78edd4dd21892a1de134d7324c4adc"
+    },
+    "fine_texture__saltpepper_low": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__saltpepper_low__denoised.ppm",
+      "sha256": "10e0aae82bb4be6cf3b3b26d639881cc4449db4bea401daf679f38b1bc7d1b1a"
+    },
+    "fine_texture__saltpepper_high": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__saltpepper_high__denoised.ppm",
+      "sha256": "c926cd81a7371a31e898df269cf07066dd368373f94c20158781e8f1c5cecd66"
+    },
+    "fine_texture__poissongaussian": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__poissongaussian__denoised.ppm",
+      "sha256": "6e5836e57846cf75e60a3c626d14019e78420992f829d9fc44c025c361473818"
+    },
+    "fine_texture__speckle": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__speckle__denoised.ppm",
+      "sha256": "b48b30c45d1e0dfa9bf2b8455c1b1e2da21b27762e5b97b0bab6611e4c60a08e"
+    },
+    "fine_texture__mixed": {
+      "path": "results/windows/20261130_124404_275477/java/fine_texture__mixed__denoised.ppm",
+      "sha256": "c0d67a55b71fd7cf3be08fae70edf76d2263fe4603352ed08d3b71bfa758643b"
+    },
+    "geometric_shapes__gaussian_low": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__gaussian_low__denoised.ppm",
+      "sha256": "4ae7da9dac4c8d4511b3dbad70243d5a928378fe457a27466bfda66b70f84ab9"
+    },
+    "geometric_shapes__gaussian_high": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__gaussian_high__denoised.ppm",
+      "sha256": "4aeec4115be4b6a3379009a43847c447cb1f245815be32f98def08b1139f33ac"
+    },
+    "geometric_shapes__saltpepper_low": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__saltpepper_low__denoised.ppm",
+      "sha256": "d419417fd51bac0ee591e82a9aeb5875b3705518efb8afd05cad949ce204697c"
+    },
+    "geometric_shapes__saltpepper_high": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__saltpepper_high__denoised.ppm",
+      "sha256": "29fa0164acbd0e62e8472acd08bb1557c73618dd67edec0b690d1af43a7cf0ee"
+    },
+    "geometric_shapes__poissongaussian": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__poissongaussian__denoised.ppm",
+      "sha256": "c0416315a12cc9d0b4b825c87780954bb393752a3f1343c7637ed255674692f5"
+    },
+    "geometric_shapes__speckle": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__speckle__denoised.ppm",
+      "sha256": "e9d3a5af0950b33a831091dfadc6297964f6193afec785d008cb6a024dc8c149"
+    },
+    "geometric_shapes__mixed": {
+      "path": "results/windows/20261130_124404_275477/java/geometric_shapes__mixed__denoised.ppm",
+      "sha256": "8392920bda0109bf9efdd6d7b02dc76ae829dabfec25c41f8ca0e2062f67499a"
+    },
+    "slanted_edge__gaussian_low": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__gaussian_low__denoised.ppm",
+      "sha256": "a6b2f13bc9152f62c5b0d05a65022e86d163f1527049488e7ffff158354383af"
+    },
+    "slanted_edge__gaussian_high": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__gaussian_high__denoised.ppm",
+      "sha256": "48c0e6e3d25e90c0448a1c6e15f259082442835b597cca6fb645097a6574e727"
+    },
+    "slanted_edge__saltpepper_low": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__saltpepper_low__denoised.ppm",
+      "sha256": "99bd85d37f0d7afa3e5644fe8196c3686d27f404d18cf88e838afe9fb949b313"
+    },
+    "slanted_edge__saltpepper_high": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__saltpepper_high__denoised.ppm",
+      "sha256": "b2b7acdb82026c7713eac037c09c1ca2c4b71a9dba427b6828df139d3d42aa20"
+    },
+    "slanted_edge__poissongaussian": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__poissongaussian__denoised.ppm",
+      "sha256": "ce79566342b48d131863b576f43779e26489039237585b662ff508ba945a44d2"
+    },
+    "slanted_edge__speckle": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__speckle__denoised.ppm",
+      "sha256": "1abeb4fcdc6527b29b37e3f156389e129c885422f04234dd7771ae1d74a7e362"
+    },
+    "slanted_edge__mixed": {
+      "path": "results/windows/20261130_124404_275477/java/slanted_edge__mixed__denoised.ppm",
+      "sha256": "2ef600ba0a2082a220f959aa660c5b6101eccaf3bd2059df66f1c685f3aaa256"
+    },
+    "flower_iso1600": {
+      "path": "results/windows/20261130_124404_275477/java/flower_iso1600__denoised.ppm",
+      "sha256": "ec437fac8a7272095cf19dbacbc49cb46169e94cac54656d3b17d7781574bf8e"
+    }
+  }
+}

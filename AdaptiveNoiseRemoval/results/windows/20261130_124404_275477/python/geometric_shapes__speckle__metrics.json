@@ -1,0 +1,16 @@
+{
+  "engine": "python",
+  "median_elapsed_ms": 65.60790003277361,
+  "warmup": 30,
+  "runs": 100,
+  "diagnostics": {
+    "estimated_global_sigma": 0.04943034052848816,
+    "poisson_a": 0.0024285227991640568,
+    "gaussian_b": 1.0000000116860974e-07,
+    "baseline_autocorr_rho0": 0.10047334432601929,
+    "impulse_pixel_ratio": 0.0070953369140625,
+    "rollback_pixel_ratio": 0.47833251953125,
+    "iterations_executed": 2,
+    "elapsed_ms": 100.5266
+  }
+}

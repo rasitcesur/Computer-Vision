@@ -1,0 +1,32 @@
+{
+  "timestamp": "20261130_152441_172004",
+  "engines_built": [
+    "cpp"
+  ],
+  "num_result_rows": 29,
+  "expected_cases": 29,
+  "quick": false,
+  "runs": 100,
+  "warmup": 30,
+  "status": "pass",
+  "parity_status": "pass",
+  "failures": [],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+  "python": "3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]",
+  "build_command": [
+    "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\cl.exe",
+    "/nologo",
+    "/std:c++17",
+    "/O2",
+    "/EHsc",
+    "/arch:AVX2",
+    "/I<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\C++",
+    "/Fe:<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\build\\20261130_152441_172004\\anr_cpp_runner.exe",
+    "<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\C++\\AdaptiveNoiseRemoval.cpp",
+    "<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\tests\\Cpp\\anr_cpp_runner.cpp"
+  ],
+  "compiler_version": "\nMicrosoft (R) C/C++ Optimizing Compiler Version 19.34.31937 for x64\nCopyright (C) Microsoft Corporation.  All rights reserved.\n\nCompiler Passes:\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\cl.exe:        Version 19.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\c1.dll:        Version 19.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\c1xx.dll:      Version 19.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\c2.dll:        Version 19.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\c1xx.dll:      Version 19.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\link.exe:      Version 14.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\mspdb140.dll:  Version 14.34.31937.0\n C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\1033\\clui.dll: Version 19.34.31937.0\n\ncl : Command line error D8003 : missing source filename\n",
+  "median_convention": "upper middle sample, matching previous Windows runners",
+  "reference_source": "ANR_AllLanguages_TestResults_20261130_124404_275477.zip"
+}

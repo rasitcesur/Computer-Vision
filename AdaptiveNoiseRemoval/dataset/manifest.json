@@ -1,0 +1,197 @@
+{
+  "clean": [
+    {
+      "name": "color_ramp",
+      "path": "dataset/clean/color_ramp.ppm"
+    },
+    {
+      "name": "fine_texture",
+      "path": "dataset/clean/fine_texture.ppm"
+    },
+    {
+      "name": "geometric_shapes",
+      "path": "dataset/clean/geometric_shapes.ppm"
+    },
+    {
+      "name": "slanted_edge",
+      "path": "dataset/clean/slanted_edge.ppm"
+    }
+  ],
+  "synthetic_pairs": [
+    {
+      "name": "color_ramp__gaussian_low",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__gaussian_low.ppm",
+      "noise_type": "gaussian_low"
+    },
+    {
+      "name": "color_ramp__gaussian_high",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__gaussian_high.ppm",
+      "noise_type": "gaussian_high"
+    },
+    {
+      "name": "color_ramp__saltpepper_low",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__saltpepper_low.ppm",
+      "noise_type": "saltpepper_low"
+    },
+    {
+      "name": "color_ramp__saltpepper_high",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__saltpepper_high.ppm",
+      "noise_type": "saltpepper_high"
+    },
+    {
+      "name": "color_ramp__poissongaussian",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__poissongaussian.ppm",
+      "noise_type": "poissongaussian"
+    },
+    {
+      "name": "color_ramp__speckle",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__speckle.ppm",
+      "noise_type": "speckle"
+    },
+    {
+      "name": "color_ramp__mixed",
+      "clean": "dataset/clean/color_ramp.ppm",
+      "noisy": "dataset/noisy/color_ramp__mixed.ppm",
+      "noise_type": "mixed"
+    },
+    {
+      "name": "fine_texture__gaussian_low",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__gaussian_low.ppm",
+      "noise_type": "gaussian_low"
+    },
+    {
+      "name": "fine_texture__gaussian_high",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__gaussian_high.ppm",
+      "noise_type": "gaussian_high"
+    },
+    {
+      "name": "fine_texture__saltpepper_low",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__saltpepper_low.ppm",
+      "noise_type": "saltpepper_low"
+    },
+    {
+      "name": "fine_texture__saltpepper_high",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__saltpepper_high.ppm",
+      "noise_type": "saltpepper_high"
+    },
+    {
+      "name": "fine_texture__poissongaussian",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__poissongaussian.ppm",
+      "noise_type": "poissongaussian"
+    },
+    {
+      "name": "fine_texture__speckle",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__speckle.ppm",
+      "noise_type": "speckle"
+    },
+    {
+      "name": "fine_texture__mixed",
+      "clean": "dataset/clean/fine_texture.ppm",
+      "noisy": "dataset/noisy/fine_texture__mixed.ppm",
+      "noise_type": "mixed"
+    },
+    {
+      "name": "geometric_shapes__gaussian_low",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__gaussian_low.ppm",
+      "noise_type": "gaussian_low"
+    },
+    {
+      "name": "geometric_shapes__gaussian_high",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__gaussian_high.ppm",
+      "noise_type": "gaussian_high"
+    },
+    {
+      "name": "geometric_shapes__saltpepper_low",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__saltpepper_low.ppm",
+      "noise_type": "saltpepper_low"
+    },
+    {
+      "name": "geometric_shapes__saltpepper_high",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__saltpepper_high.ppm",
+      "noise_type": "saltpepper_high"
+    },
+    {
+      "name": "geometric_shapes__poissongaussian",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__poissongaussian.ppm",
+      "noise_type": "poissongaussian"
+    },
+    {
+      "name": "geometric_shapes__speckle",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__speckle.ppm",
+      "noise_type": "speckle"
+    },
+    {
+      "name": "geometric_shapes__mixed",
+      "clean": "dataset/clean/geometric_shapes.ppm",
+      "noisy": "dataset/noisy/geometric_shapes__mixed.ppm",
+      "noise_type": "mixed"
+    },
+    {
+      "name": "slanted_edge__gaussian_low",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__gaussian_low.ppm",
+      "noise_type": "gaussian_low"
+    },
+    {
+      "name": "slanted_edge__gaussian_high",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__gaussian_high.ppm",
+      "noise_type": "gaussian_high"
+    },
+    {
+      "name": "slanted_edge__saltpepper_low",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__saltpepper_low.ppm",
+      "noise_type": "saltpepper_low"
+    },
+    {
+      "name": "slanted_edge__saltpepper_high",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__saltpepper_high.ppm",
+      "noise_type": "saltpepper_high"
+    },
+    {
+      "name": "slanted_edge__poissongaussian",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__poissongaussian.ppm",
+      "noise_type": "poissongaussian"
+    },
+    {
+      "name": "slanted_edge__speckle",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__speckle.ppm",
+      "noise_type": "speckle"
+    },
+    {
+      "name": "slanted_edge__mixed",
+      "clean": "dataset/clean/slanted_edge.ppm",
+      "noisy": "dataset/noisy/slanted_edge__mixed.ppm",
+      "noise_type": "mixed"
+    }
+  ],
+  "real": [
+    {
+      "name": "flower_iso1600",
+      "input": "dataset/real/flower_iso1600.ppm",
+      "source_note": "dataset/real/flower_iso1600_reference_url.txt"
+    }
+  ]
+}

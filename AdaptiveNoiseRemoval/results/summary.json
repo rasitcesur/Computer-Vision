@@ -1,0 +1,138 @@
+{
+  "engines": {
+    "java": {
+      "cases": 29,
+      "synthetic_median_ms": 246.2265,
+      "flower_ms": 12020.6439,
+      "exact": 29,
+      "maxdiff": 0,
+      "maxmae": 0.0,
+      "improved": 24,
+      "means": {
+        "psnr_input": 23.596471279625124,
+        "psnr_output": 29.886884467327043,
+        "psnr_gain": 6.290413187701919,
+        "mae_input": 8.779274713425409,
+        "mae_output": 4.938717615036738,
+        "global_ssim_input": 0.9678806545690491,
+        "global_ssim_output": 0.9910081567305612
+      }
+    },
+    "cpp": {
+      "cases": 29,
+      "synthetic_median_ms": 65.53105,
+      "flower_ms": 1852.3232,
+      "exact": 4,
+      "maxdiff": 1,
+      "maxmae": 0.0009663899739583334,
+      "improved": 24,
+      "means": {
+        "psnr_input": 23.596471279625124,
+        "psnr_output": 29.886910149211964,
+        "psnr_gain": 6.29043886958684,
+        "mae_input": 8.779274713425409,
+        "mae_output": 4.938713073730469,
+        "global_ssim_input": 0.9678806545690491,
+        "global_ssim_output": 0.9910081640463126
+      }
+    },
+    "python": {
+      "cases": 29,
+      "synthetic_median_ms": 65.37030002800748,
+      "flower_ms": 2725.0904999673367,
+      "exact": 4,
+      "maxdiff": 1,
+      "maxmae": 0.0009613037109375,
+      "improved": 24,
+      "means": {
+        "psnr_input": 23.596471279625124,
+        "psnr_output": 29.886897670583913,
+        "psnr_gain": 6.290426390958786,
+        "mae_input": 8.779274713425409,
+        "mae_output": 4.938713618687221,
+        "global_ssim_input": 0.9678806545690491,
+        "global_ssim_output": 0.9910081644295433
+      }
+    },
+    "rust": {
+      "cases": 29,
+      "synthetic_median_ms": 54.37545,
+      "flower_ms": 2312.9111,
+      "exact": 4,
+      "maxdiff": 1,
+      "maxmae": 0.0009562174479166666,
+      "improved": 24,
+      "means": {
+        "psnr_input": 23.596471279625124,
+        "psnr_output": 29.886916286494902,
+        "psnr_gain": 6.290445006869774,
+        "mae_input": 8.779274713425409,
+        "mae_output": 4.938711983816964,
+        "global_ssim_input": 0.9678806545690491,
+        "global_ssim_output": 0.9910081671595387
+      }
+    },
+    "csharp": {
+      "cases": 29,
+      "synthetic_median_ms": 92.31315000000001,
+      "flower_ms": 4344.2569,
+      "exact": 6,
+      "maxdiff": 1,
+      "maxmae": 0.00023905436197916666,
+      "improved": 24,
+      "means": {
+        "psnr_input": 23.596471279625124,
+        "psnr_output": 29.886886933669835,
+        "psnr_gain": 6.290415654044709,
+        "mae_input": 8.779274713425409,
+        "mae_output": 4.938720158168247,
+        "global_ssim_input": 0.9678806545690491,
+        "global_ssim_output": 0.9910081590769295
+      }
+    }
+  },
+  "completed_cases": 145,
+  "declared_measured_calls": 14500,
+  "retained_raw_samples": 2900,
+  "output_hashes_verified": 145,
+  "cpp_input_hashes_verified": 37,
+  "max_reported_psnr_delta_db": 3.7566578825476427e-06,
+  "max_reported_global_ssim_delta": 1.9273471707492718e-12,
+  "source_archives": {
+    "ANR_AllLanguages_TestResults_20261130_124404_275477.zip": "8082ca6678c30c44afbb1719fc4a70e6fef5115c7fed48893b1c980b1b7072e7",
+    "ANR_NativeCPP_TestResults_20261130_152441_172004.zip": "18c24860dd9467df9391b0ff70cbb660c4b553a2595d5adb032e46638b17f235"
+  },
+  "redacted_public_records": [
+    "results/windows/20261130_152441_172004/summary.json",
+    "results/windows/20261130_152441_172004/logs/build_cpp.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__gaussian_high.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__gaussian_low.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__mixed.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__poissongaussian.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__saltpepper_high.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__saltpepper_low.log",
+    "results/windows/20261130_152441_172004/logs/color_ramp__speckle.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__gaussian_high.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__gaussian_low.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__mixed.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__poissongaussian.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__saltpepper_high.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__saltpepper_low.log",
+    "results/windows/20261130_152441_172004/logs/fine_texture__speckle.log",
+    "results/windows/20261130_152441_172004/logs/flower_iso1600.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__gaussian_high.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__gaussian_low.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__mixed.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__poissongaussian.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__saltpepper_high.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__saltpepper_low.log",
+    "results/windows/20261130_152441_172004/logs/geometric_shapes__speckle.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__gaussian_high.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__gaussian_low.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__mixed.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__poissongaussian.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__saltpepper_high.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__saltpepper_low.log",
+    "results/windows/20261130_152441_172004/logs/slanted_edge__speckle.log"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "engine": "rust",
+  "median_elapsed_ms": 2312.911100,
+  "warmup": 30,
+  "runs": 100,
+  "diagnostics": {
+    "estimated_global_sigma": 0.00684230,
+    "poisson_a": 0.00000000,
+    "gaussian_b": 0.00007330,
+    "baseline_autocorr_rho0": 0.40000001,
+    "impulse_pixel_ratio": 0.01508091,
+    "rollback_pixel_ratio": 0.63766098,
+    "iterations_executed": 2,
+    "elapsed_ms_last": 1902.060000
+  }
+}

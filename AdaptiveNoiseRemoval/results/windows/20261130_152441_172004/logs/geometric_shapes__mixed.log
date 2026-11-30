@@ -1,0 +1,2 @@
+COMMAND: ['<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\build\\20261130_152441_172004\\anr_cpp_runner.exe', '<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\dataset\\noisy\\geometric_shapes__mixed.ppm', '<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\results\\ANR_NativeCPP_TestResults_20261130_152441_172004\\cpp\\geometric_shapes__mixed__denoised.ppm', '<WORKSPACE>\\ANR_NativeCPP_TestKit_v0.1.0\\results\\ANR_NativeCPP_TestResults_20261130_152441_172004\\cpp\\geometric_shapes__mixed__metrics.json', '100', '30']
+EXIT: 0
