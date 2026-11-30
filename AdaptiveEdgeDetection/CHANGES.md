@@ -1,8 +1,9 @@
-# 1.0.0 — Initial public release
+# 1.0.0 — C# integration update
 
-- Validated all four languages and both Rust math configurations on the same Windows host.
-- Canonical Rust sigma, Gaussian math, rounding and ridge detection.
-- Company-independent Java classes and portable C++ test headers.
-- Current reference maps and benchmark evidence.
-- Release, Python and Rust package metadata aligned to 1.0.0; tested detector source unchanged.
-- Validation evidence retains the actual internal candidate and build version identifiers for traceability.
+- Added the validated independent C# implementation and C# 11 / .NET 7 build projects.
+- Added C# runner, offline NuGet configuration and all-language orchestration support.
+- Validated five languages and six configurations on Windows: 120/120 functional cases, exact Java/frozen binary parity, 12,000 measured calls.
+- Replaced benchmark evidence with the latest same-host run; retained original run metadata.
+- Preserved all existing Java, C++17, Python/Cython and Rust detector sources and frozen references.
+- Public tests exclude the optional private photo by default.
+- Retained Apache-2.0 and version 1.0.0 for repository compatibility.

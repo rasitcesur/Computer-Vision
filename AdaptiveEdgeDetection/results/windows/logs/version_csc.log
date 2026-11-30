@@ -1,0 +1,5 @@
+COMMAND: ['C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\Roslyn\\csc.exe', '/version']
+4.4.0-6.22580.4 (d7a61210)
+
+
+EXIT: 0

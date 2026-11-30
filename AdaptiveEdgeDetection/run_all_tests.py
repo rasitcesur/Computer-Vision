@@ -4,7 +4,8 @@ import argparse, csv, datetime, hashlib, json, math, os, platform, shutil, stati
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 DEFAULT_MSVC_CL=r'C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\Hostx64\x64\cl.exe'
-ENGINES=('java','cpp','python','rust')
+DEFAULT_CSC=r'C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\Roslyn\csc.exe'
+ENGINES=('java','cpp','python','rust','csharp')
 MODES=('adaptive','global','adaptive_ridge','global_ridge')
 
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -122,7 +123,7 @@ def main(a,out,report):
     logs=out/'logs'; logs.mkdir()
     exe='.exe' if os.name=='nt' else ''
     report['environment'].update(numpy=np.__version__,opencv=cv2.__version__,opencv_threads=1)
-    for key,cmd in {'java':['java','-version'],'javac':['javac','-version'],'rustc':['rustc','-vV'],'cargo':['cargo','--version'],'g++':['g++','--version'],'cl':['cl']}.items():
+    for key,cmd in {'java':['java','-version'],'javac':['javac','-version'],'rustc':['rustc','-vV'],'cargo':['cargo','--version'],'g++':['g++','--version'],'cl':['cl'],'dotnet':['dotnet','--info']}.items():
         try: command(cmd,logs/f'version_{key}.log',timeout=20)
         except Exception: pass
     manifest=json.loads((ROOT/'fixtures/manifest.json').read_text())
@@ -134,7 +135,7 @@ def main(a,out,report):
         rgb=np.fromfile(p,dtype=np.uint8).reshape(h,w,3)
         cases[name]=(rgb,p,meta)
     if a.quick: cases={k:v for k,v in cases.items() if k in ('constant','step','photo')}
-    active={}; rust_env=os.environ.copy()
+    active={}; runner_envs={}; rust_env=os.environ.copy()
     msvc_cache=None
     def get_msvc(log):
         nonlocal msvc_cache
@@ -148,6 +149,34 @@ def main(a,out,report):
     rust_env['RUSTFLAGS']='-C target-cpu=native' if a.native else ''
     report['rustflags']=rust_env['RUSTFLAGS']
     def build_one(name):
+        if name=='csharp':
+            target=build/'csharp'; target.mkdir(exist_ok=True)
+            dll=target/'Aed.Test.dll'; dll.unlink(missing_ok=True)
+            dotnet=shutil.which('dotnet')
+            if not dotnet:
+                message='dotnet not found. Install the x64 .NET 7 SDK and reopen the terminal.'
+                (logs/'build_csharp.log').write_text(message+'\n',encoding='utf-8')
+                raise RuntimeError(message)
+            cs_env=os.environ.copy()
+            cs_env.update(DOTNET_CLI_TELEMETRY_OPTOUT='1',DOTNET_NOLOGO='1')
+            # Run with the default optimized JIT (no tiered compilation), consistently for every case.
+            cs_env['DOTNET_TieredCompilation']='0'
+            compiler_args=[]
+            compiler_path=None
+            if a.csharp_compiler=='roslyn' or (a.csharp_compiler=='auto' and os.name=='nt'):
+                compiler=Path(a.csc_path or DEFAULT_CSC)
+                if not compiler.is_file():
+                    message=f'Roslyn compiler not found: {compiler}. Use --csc-path or --csharp-compiler sdk.'
+                    (logs/'build_csharp.log').write_text(message+'\n',encoding='utf-8')
+                    raise RuntimeError(message)
+                compiler_path=str(compiler.resolve())
+                command([compiler_path,'/version'],logs/'version_csc.log',env=cs_env)
+                compiler_args=[f'-p:CscToolPath={compiler.parent.resolve()}',f'-p:CscToolExe={compiler.name}']
+            report['csharp_runtime_environment']={'DOTNET_TieredCompilation':'0','target_framework':'net7.0','language_version':'11.0','compiler':compiler_path or 'SDK Roslyn','timing_input':'packed RGB int[]'}
+            command([dotnet,'build',ROOT/'tests/CSharp/Aed.Test.csproj','-c','Release','--output',target,'--nologo','--no-incremental','-v:normal','-p:UseSharedCompilation=false','-p:RunAnalyzers=false',*compiler_args],logs/'build_csharp.log',env=cs_env)
+            if not dll.is_file(): raise RuntimeError(f'C# compiler returned success but executable DLL is missing: {dll}')
+            runner_envs[name]=cs_env
+            return [dotnet,dll]
         if name=='java':
             command(['javac','-d',build,ROOT/'Java/AdaptiveEdgeDetection.java',ROOT/'tests/EdgeDetectionTest.java'],logs/'build_java.log')
             return ['java','-Djava.awt.headless=true','-cp',build,'EdgeDetectionTest']
@@ -194,7 +223,7 @@ def main(a,out,report):
             for name,runner in active.items():
                 key=f'{name}_{mode}'; dest=folder/f'{key}.bin'
                 try:
-                    s=command([*runner,w,h,raw,dest,mode,a.warmup,a.runs],folder/f'{key}.log',timeout=900)
+                    s=command([*runner,w,h,raw,dest,mode,a.warmup,a.runs],folder/f'{key}.log',env=runner_envs.get(name),timeout=900)
                     stats=json.loads(s.strip().splitlines()[-1]); samples=stats['samples_ms']; assert len(samples)==a.runs
                     edge=np.fromfile(dest,dtype=np.uint8).reshape(h,w); assert np.isin(edge,[0,1]).all()
                     if case=='constant': assert not edge.any()
@@ -242,10 +271,10 @@ def main(a,out,report):
     report['functional_pass']=functional; report['exact_java_pass']=exact; report['golden_pass']=golden_ok; report['status']='pass' if functional and exact and golden_ok else 'fail'
 
 def entry():
-    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--warmup',type=int,default=30); p.add_argument('--runs',type=int,default=100); p.add_argument('--engines',nargs='+',choices=ENGINES,default=list(ENGINES)); p.add_argument('--native',action='store_true'); p.add_argument('--no-std',action='store_true',help='Also test corrected Rust without std feature'); p.add_argument('--quick',action='store_true'); p.add_argument('--include-photo',action='store_true',help='Include the optional privately supplied storm fixture'); p.add_argument('--cpp-compiler',choices=['auto','gcc','msvc'],default='auto'); p.add_argument('--msvc-cl',default=DEFAULT_MSVC_CL if os.name=='nt' else None,help='Absolute x64 cl.exe path; Windows default is VS 2022 Community MSVC 14.34.31933'); a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__); p.add_argument('--warmup',type=int,default=30); p.add_argument('--runs',type=int,default=100); p.add_argument('--engines',nargs='+',choices=ENGINES,default=list(ENGINES)); p.add_argument('--native',action='store_true'); p.add_argument('--no-std',action='store_true',help='Also test the Rust no_std configuration'); p.add_argument('--quick',action='store_true'); p.add_argument('--include-photo',action='store_true',help='Include the optional privately supplied storm fixture'); p.add_argument('--cpp-compiler',choices=['auto','gcc','msvc'],default='auto'); p.add_argument('--msvc-cl',default=DEFAULT_MSVC_CL if os.name=='nt' else None,help='Absolute x64 cl.exe path; Windows default is VS 2022 Community MSVC 14.34.31933'); p.add_argument('--csharp-compiler',choices=['auto','roslyn','sdk'],default='auto',help='Windows auto uses the specified Visual Studio Roslyn; sdk uses the dotnet SDK compiler'); p.add_argument('--csc-path',default=DEFAULT_CSC if os.name=='nt' else None,help='Absolute path to Visual Studio csc.exe'); a=p.parse_args()
     if a.warmup<0 or a.runs<1: p.error('invalid sample counts')
     stamp=datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f'); out=ROOT/'local-results'/stamp; out.mkdir(parents=True)
-    report={'version':'1.0.0','environment':{'platform':platform.platform(),'machine':platform.machine(),'processor':platform.processor(),'cpu_identifier':os.environ.get('PROCESSOR_IDENTIFIER'),'logical_cpus':os.cpu_count(),'python':sys.version},'settings':vars(a),'builds':{},'cases':{},'status':'fail'}
+    report={'version':'1.0.0','test_kit':'public-csharp-net7-roslyn','environment':{'platform':platform.platform(),'machine':platform.machine(),'processor':platform.processor(),'cpu_identifier':os.environ.get('PROCESSOR_IDENTIFIER'),'logical_cpus':os.cpu_count(),'python':sys.version},'settings':vars(a),'builds':{},'cases':{},'status':'fail'}
     try: main(a,out,report)
     except Exception:
         report['fatal_error']=traceback.format_exc(); print(report['fatal_error'],file=sys.stderr)
@@ -255,10 +284,10 @@ def entry():
         with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
             for f in sorted(out.rglob('*')):
                 if f.is_file(): z.write(f,f.relative_to(out))
-            for sub in ('Java','C++','Python','Rust','tests','fixtures','reference'):
+            for sub in ('Java','C++','Python','Rust','CSharp','tests','fixtures','reference'):
                 for f in sorted((ROOT/sub).rglob('*')):
-                    if f.is_file() and ('build' not in f.relative_to(ROOT).parts) and ('__pycache__' not in f.parts) and f.suffix in ('.java','.cpp','.h','.pyx','.rs','.toml','.lock','.py','.json','.rgb','.bin') and f.name!='adaptive_edge.cpp': z.write(f,'reproducibility/'+str(f.relative_to(ROOT)))
-            for f in ('run_all_tests.py','README.md','LICENSE','requirements-test.txt','CHANGES.md','run_all_tests.bat','run_quick_msvc.bat'):
+                    if f.is_file() and not any(part in ('build','bin','obj','target','__pycache__') for part in f.relative_to(ROOT).parts) and f.suffix in ('.java','.cpp','.h','.pyx','.rs','.toml','.lock','.py','.json','.rgb','.bin','.cs','.csproj') and f.name!='adaptive_edge.cpp': z.write(f,'reproducibility/'+str(f.relative_to(ROOT)))
+            for f in ('run_all_tests.py','README.md','LICENSE','requirements-test.txt','CHANGES.md','run_all_tests.bat','run_quick_msvc.bat','NuGet.Config','VERSION'):
                 if (ROOT/f).exists(): z.write(ROOT/f,'reproducibility/'+f)
         print('STATUS:',report['status'],'\nUPLOAD:',archive,flush=True)
     return 0 if report['status']=='pass' else 1

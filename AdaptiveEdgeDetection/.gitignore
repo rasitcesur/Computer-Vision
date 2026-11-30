@@ -15,3 +15,8 @@ fixtures/photo.rgb
 images/sea_storm.png
 reference/photo_*.bin
 results/windows/cases/photo/
+
+CSharp/bin/
+CSharp/obj/
+tests/CSharp/bin/
+tests/CSharp/obj/
