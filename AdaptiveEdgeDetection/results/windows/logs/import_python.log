@@ -1,0 +1,4 @@
+COMMAND: ['C:\\Python314\\python.exe', '-c', 'import adaptive_edge']
+
+
+EXIT: 0

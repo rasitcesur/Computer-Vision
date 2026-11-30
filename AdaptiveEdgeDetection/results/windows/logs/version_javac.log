@@ -1,0 +1,5 @@
+COMMAND: ['javac', '-version']
+javac 17.0.12
+
+
+EXIT: 0

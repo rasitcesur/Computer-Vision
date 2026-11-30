@@ -1,0 +1,7 @@
+COMMAND: ['C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.34.31933\\bin\\Hostx64\\x64\\cl.exe', '/nologo', '/std:c++17', '/O2', '/EHsc', '/fp:strict', '/DNDEBUG', '/I<PROJECT_ROOT>\\C++', '<PROJECT_ROOT>\\tests\\test_cpp.cpp', '<PROJECT_ROOT>\\C++\\AdaptiveEdgeDetection.cpp', '/Fe:<PROJECT_ROOT>\\.build\\test_cpp.exe']
+test_cpp.cpp
+AdaptiveEdgeDetection.cpp
+Generating Code...
+
+
+EXIT: 0

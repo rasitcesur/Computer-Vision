@@ -1,0 +1,30 @@
+COMMAND: ['C:\\Python314\\python.exe', 'setup.py', 'build_ext', '--inplace', '--force']
+Compiling adaptive_edge.pyx because it changed.
+[1/1] Cythonizing adaptive_edge.pyx
+running build_ext
+building 'adaptive_edge' extension
+"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\Hostx64\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -IC:\Python314\Lib\site-packages\numpy\_core\include -I. -IC:\Python314\include -IC:\Python314\Include "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\ATLMFC\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.22000.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\cppwinrt" "-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um" /EHsc /TpAdaptiveEdgeDetection.cpp /Fobuild\temp.win-amd64-cpython-314\Release\AdaptiveEdgeDetection.obj /std:c++17 /O2 /Oi /Ot /DNDEBUG /fp:strict
+AdaptiveEdgeDetection.cpp
+<PROJECT_ROOT>\Python\../C++/AdaptiveEdgeDetection.cpp(1165): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+        with
+        [
+            T=int32_t
+        ]
+<PROJECT_ROOT>\Python\../C++/AdaptiveEdgeDetection.cpp(1166): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+        with
+        [
+            T=int32_t
+        ]
+<PROJECT_ROOT>\Python\../C++/AdaptiveEdgeDetection.cpp(1793): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\Hostx64\x64\cl.exe" /c /nologo /O2 /W3 /GL /DNDEBUG /MD -IC:\Python314\Lib\site-packages\numpy\_core\include -I. -IC:\Python314\include -IC:\Python314\Include "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\ATLMFC\include" "-IC:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include" "-IC:\Program Files (x86)\Windows Kits\10\include\10.0.22000.0\ucrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\um" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\shared" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\winrt" "-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.22000.0\\cppwinrt" "-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um" /EHsc /Tpadaptive_edge.cpp /Fobuild\temp.win-amd64-cpython-314\Release\adaptive_edge.obj /std:c++17 /O2 /Oi /Ot /DNDEBUG /fp:strict
+adaptive_edge.cpp
+adaptive_edge.cpp(12095): warning C4551: function call missing argument list
+adaptive_edge.cpp(13425): warning C4551: function call missing argument list
+"C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\bin\Hostx64\x64\link.exe" /nologo /INCREMENTAL:NO /LTCG /DLL /MANIFEST:EMBED,ID=2 /MANIFESTUAC:NO /LIBPATH:C:\Python314\libs /LIBPATH:C:\Python314 /LIBPATH:C:\Python314\PCbuild\amd64 "/LIBPATH:C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\ATLMFC\lib\x64" "/LIBPATH:C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.34.31933\lib\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\lib\10.0.22000.0\ucrt\x64" "/LIBPATH:C:\Program Files (x86)\Windows Kits\10\\lib\10.0.22000.0\\um\x64" /EXPORT:PyInit_adaptive_edge build\temp.win-amd64-cpython-314\Release\AdaptiveEdgeDetection.obj build\temp.win-amd64-cpython-314\Release\adaptive_edge.obj /OUT:build\lib.win-amd64-cpython-314\adaptive_edge.cp314-win_amd64.pyd /IMPLIB:build\temp.win-amd64-cpython-314\Release\adaptive_edge.cp314-win_amd64.lib
+   Creating library build\temp.win-amd64-cpython-314\Release\adaptive_edge.cp314-win_amd64.lib and object build\temp.win-amd64-cpython-314\Release\adaptive_edge.cp314-win_amd64.exp
+Generating code
+Finished generating code
+copying build\lib.win-amd64-cpython-314\adaptive_edge.cp314-win_amd64.pyd -> 
+
+
+EXIT: 0

@@ -1,0 +1,17 @@
+.build/
+local-results/
+*.zip
+__pycache__/
+*.pyc
+*.class
+*.obj
+*.exe
+*.so
+*.pyd
+Python/build/
+Python/adaptive_edge.cpp
+Rust/target/
+fixtures/photo.rgb
+images/sea_storm.png
+reference/photo_*.bin
+results/windows/cases/photo/

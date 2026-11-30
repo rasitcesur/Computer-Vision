@@ -1,0 +1,6 @@
+COMMAND: ['cargo', 'build', '--release', '--offline', '--manifest-path', '<PROJECT_ROOT>\\Rust\\Cargo.toml', '--target-dir', '<PROJECT_ROOT>\\.build\\rust']
+
+   Compiling aed-rust-testkit v1.0.1 (<PROJECT_ROOT>\Rust)
+    Finished `release` profile [optimized] target(s) in 15.33s
+
+EXIT: 0

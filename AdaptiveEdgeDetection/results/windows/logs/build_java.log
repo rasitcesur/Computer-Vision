@@ -1,0 +1,4 @@
+COMMAND: ['javac', '-d', '<PROJECT_ROOT>\\.build', '<PROJECT_ROOT>\\Java\\AdaptiveEdgeDetection.java', '<PROJECT_ROOT>\\tests\\EdgeDetectionTest.java']
+
+
+EXIT: 0

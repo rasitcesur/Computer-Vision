@@ -1,0 +1,7 @@
+COMMAND: ['java', '-version']
+
+openjdk version "17.0.12" 2024-07-16 LTS
+OpenJDK Runtime Environment Microsoft-9889599 (build 17.0.12+7-LTS)
+OpenJDK 64-Bit Server VM Microsoft-9889599 (build 17.0.12+7-LTS, mixed mode, sharing)
+
+EXIT: 0
