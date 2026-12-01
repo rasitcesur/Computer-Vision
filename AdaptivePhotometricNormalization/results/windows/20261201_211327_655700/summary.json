@@ -1,0 +1,22 @@
+{
+  "expected_cases": 260,
+  "completed_cases": 260,
+  "contract_passed_cases": 260,
+  "timing_samples": 5200,
+  "build_status": {
+    "java": "passed",
+    "cpp": "passed",
+    "python": "passed",
+    "rust": "passed",
+    "csharp": "passed"
+  },
+  "error_count": 0,
+  "parity_pairs": 208,
+  "parity_within_one_u8": 176,
+  "quality_flag_counts": {
+    "full_encoded_clip_changed": 25,
+    "new_encoded_clipping": 20,
+    "psnr_regression": 85,
+    "clean_reference_changed": 25
+  }
+}

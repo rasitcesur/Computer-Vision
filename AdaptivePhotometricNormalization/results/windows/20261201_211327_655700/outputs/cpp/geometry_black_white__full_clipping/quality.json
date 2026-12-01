@@ -1,0 +1,142 @@
+{
+  "input_mean_linear_luminance": 0.35011085867881775,
+  "output_mean_linear_luminance": 0.46751779317855835,
+  "changed_pixel_fraction": 0.9561309814453125,
+  "mean_abs_rgb_change": 31.87823486328125,
+  "new_encoded_clip_channel_fraction": 0.0,
+  "encoded_clip_bit_mismatch_pixels": 0,
+  "full_encoded_clip_pixels": 6000,
+  "full_encoded_clip_invalid_missed": 0,
+  "underexposed_bit_mismatch_pixels": 0,
+  "full_encoded_clip_rgb_changed": 3125,
+  "validity_counts": {
+    "0": 4168,
+    "1": 0,
+    "2": 55368,
+    "3": 0,
+    "4": 0,
+    "5": 6000
+  },
+  "status_bit_counts": {
+    "0": 6000,
+    "1": 6000,
+    "2": 6000,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 6000
+  },
+  "unknown_validity_count": 0,
+  "map_stats": {
+    "illumination_map": {
+      "nonfinite": 0,
+      "min": 0.03543606400489807,
+      "max": 0.9998919367790222,
+      "mean": 0.3375380072625944,
+      "p05": 0.03563505783677101,
+      "p95": 0.9405901432037354
+    },
+    "transmission_map": {
+      "nonfinite": 0,
+      "min": 0.7268847823143005,
+      "max": 1.0,
+      "mean": 0.9708821674221326,
+      "p05": 0.7515764236450195,
+      "p95": 1.0
+    },
+    "gain_map": {
+      "nonfinite": 0,
+      "min": 0.8684935569763184,
+      "max": 3.7902793884277344,
+      "mean": 2.0835413206041267,
+      "p05": 0.9993789196014404,
+      "p95": 3.725158929824829
+    },
+    "rollback_alpha_map": {
+      "nonfinite": 0,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "p05": 1.0,
+      "p95": 1.0
+    }
+  },
+  "alpha_exact": null,
+  "physical_clip_channel_fraction": 0.091552734375,
+  "physical_full_clip_pixels": 6000,
+  "physical_full_clip_invalid_missed": 0,
+  "input_quality": {
+    "psnr_db": 17.221685227850102,
+    "exact_rgb_match": false,
+    "mae": 9.182968139648438,
+    "ssim": 0.9479591275247891,
+    "delta_e00_mean": 2.5366552391644337,
+    "delta_e00_p95": 10.180126317253677,
+    "observable_fraction": 0.908447265625,
+    "observable_psnr_db": null,
+    "observable_delta_e00_mean": 0.0,
+    "observable_delta_e00_p95": 0.0,
+    "edge_recall_proxy": 1.0,
+    "edge_precision_proxy": 0.8733240869163199,
+    "gradient_reversal_fraction": 0.0032,
+    "laplacian_energy_ratio_proxy": 2.454803705215454
+  },
+  "output_quality": {
+    "psnr_db": 13.924020744742089,
+    "exact_rgb_match": false,
+    "mae": 40.36180114746094,
+    "ssim": 0.8777976595546338,
+    "delta_e00_mean": 13.466367722681756,
+    "delta_e00_p95": 21.58762657559973,
+    "observable_fraction": 0.908447265625,
+    "observable_psnr_db": 16.148929649135727,
+    "observable_delta_e00_mean": 12.107964015972891,
+    "observable_delta_e00_p95": 19.721226278052107,
+    "edge_recall_proxy": 1.0,
+    "edge_precision_proxy": 0.8741323461360482,
+    "gradient_reversal_fraction": 0.0032,
+    "laplacian_energy_ratio_proxy": 3.453280210494995
+  },
+  "psnr_gain_db": -3.2976644831080133,
+  "contract_checks": {
+    "finite_maps": true,
+    "finite_diagnostics": true,
+    "known_validity": true,
+    "encoded_clip_bits": true,
+    "full_clipping_invalid": true,
+    "underexposed_bit": true,
+    "alpha_preserved": true,
+    "rollback_range": true,
+    "transmission_range": true,
+    "positive_gain": true
+  },
+  "contract_pass": true,
+  "quality_flags": {
+    "full_encoded_clip_changed": true,
+    "new_encoded_clipping": false,
+    "psnr_regression": true,
+    "clean_reference_changed": false
+  },
+  "estimated_sigma": 9.999999747e-05,
+  "estimated_illuminant": [
+    0.5973963141,
+    0.5630945563,
+    0.5709993243
+  ],
+  "estimated_airlight": [
+    0.602496922,
+    0.6391989589,
+    0.6303501129
+  ],
+  "applied_polarizer_strength": 0.2199999988,
+  "raw_output_hashes": {
+    "image": "1df019c3697cb7de2ef9e86e71b1d2e4d79bddcbb1691c8cb4364e16f7982364",
+    "illumination_map": "e63c0153f96cc2360289220b693ecc33a1b2e503fc5814c254b65fea11cba440",
+    "transmission_map": "f07b7d3e6fcaac609bd77eba1e00f0e96dc74b4bbc218d4c51446af461da79ed",
+    "gain_map": "d728ba0ac00ec3abc453aa5a0c88d0078eafbab8358bbc36fd6b3fd37d3544d1",
+    "rollback_alpha_map": "17faa485f5409354c6aed458c8cc8dfad1922c98532b3e0349c26f9349388261",
+    "status_bitmask": "8d3c3523a6651738da1a341cf0b6b65f41dc4ed52cbe9aac0d34a29a32c9c10f",
+    "validity_class": "b8fc4698a49f73224c48401b1e654fbf53fac756ce1bdf871f759cf8826e61c5"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "input_mean_linear_luminance": 0.30243006348609924,
+  "output_mean_linear_luminance": 0.3092501163482666,
+  "changed_pixel_fraction": 1.0,
+  "mean_abs_rgb_change": 5.104970296223958,
+  "new_encoded_clip_channel_fraction": 0.0,
+  "encoded_clip_bit_mismatch_pixels": 0,
+  "full_encoded_clip_pixels": 0,
+  "full_encoded_clip_invalid_missed": 0,
+  "underexposed_bit_mismatch_pixels": 0,
+  "full_encoded_clip_rgb_changed": 0,
+  "validity_counts": {
+    "0": 65536,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "status_bit_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+  },
+  "unknown_validity_count": 0,
+  "map_stats": {
+    "illumination_map": {
+      "nonfinite": 0,
+      "min": 0.26869523525238037,
+      "max": 0.35067299008369446,
+      "mean": 0.30184102674411406,
+      "p05": 0.27527329325675964,
+      "p95": 0.33545610308647156
+    },
+    "transmission_map": {
+      "nonfinite": 0,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "p05": 1.0,
+      "p95": 1.0
+    },
+    "gain_map": {
+      "nonfinite": 0,
+      "min": 1.0001401901245117,
+      "max": 1.0448049306869507,
+      "mean": 1.0254304039317503,
+      "p05": 1.0021388530731201,
+      "p95": 1.0443882942199707
+    },
+    "rollback_alpha_map": {
+      "nonfinite": 0,
+      "min": 1.0,
+      "max": 1.0,
+      "mean": 1.0,
+      "p05": 1.0,
+      "p95": 1.0
+    }
+  },
+  "alpha_exact": true,
+  "input_quality": {
+    "psnr_db": null,
+    "exact_rgb_match": true,
+    "mae": 0.0,
+    "ssim": 1.0,
+    "delta_e00_mean": 0.0,
+    "delta_e00_p95": 0.0,
+    "observable_fraction": 1.0,
+    "observable_psnr_db": null,
+    "observable_delta_e00_mean": 0.0,
+    "observable_delta_e00_p95": 0.0,
+    "edge_recall_proxy": 1.0,
+    "edge_precision_proxy": 1.0,
+    "gradient_reversal_fraction": 0.0,
+    "laplacian_energy_ratio_proxy": 1.0
+  },
+  "output_quality": {
+    "psnr_db": 32.8545423552371,
+    "exact_rgb_match": false,
+    "mae": 5.104970296223958,
+    "ssim": 0.9971938150809428,
+    "delta_e00_mean": 4.042728101873843,
+    "delta_e00_p95": 5.949127772044198,
+    "observable_fraction": 1.0,
+    "observable_psnr_db": 32.8545423552371,
+    "observable_delta_e00_mean": 4.042728101873843,
+    "observable_delta_e00_p95": 5.949127772044198,
+    "edge_recall_proxy": 1.0,
+    "edge_precision_proxy": 1.0,
+    "gradient_reversal_fraction": 0.0,
+    "laplacian_energy_ratio_proxy": 1.017319679260254
+  },
+  "psnr_gain_db": null,
+  "contract_checks": {
+    "finite_maps": true,
+    "finite_diagnostics": true,
+    "known_validity": true,
+    "encoded_clip_bits": true,
+    "full_clipping_invalid": true,
+    "underexposed_bit": true,
+    "alpha_preserved": true,
+    "rollback_range": true,
+    "transmission_range": true,
+    "positive_gain": true
+  },
+  "contract_pass": true,
+  "quality_flags": {
+    "full_encoded_clip_changed": false,
+    "new_encoded_clipping": false,
+    "psnr_regression": false,
+    "clean_reference_changed": true
+  },
+  "estimated_sigma": 0.0001,
+  "estimated_illuminant": [
+    0.6341373,
+    0.56704944,
+    0.5256642
+  ],
+  "estimated_airlight": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "applied_polarizer_strength": 0.0,
+  "raw_output_hashes": {
+    "image": "53e27601ecb4207fc449cda43dd5795b17398a8cd677954c9e3a88749b87c7e6",
+    "illumination_map": "ba7ec3bed404aa7e9e89059b326d0885950f495ac0276aff04128ef4c7c452f3",
+    "transmission_map": "17faa485f5409354c6aed458c8cc8dfad1922c98532b3e0349c26f9349388261",
+    "gain_map": "409133f0efb1a7ea182c23d9aedcaf2628543f5b68c3e77d2b089a0511913362",
+    "rollback_alpha_map": "17faa485f5409354c6aed458c8cc8dfad1922c98532b3e0349c26f9349388261",
+    "status_bitmask": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+    "validity_class": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31"
+  }
+}

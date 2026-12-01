@@ -1,0 +1,5 @@
+numpy>=1.26
+Pillow>=10
+Cython>=3.0,<4
+setuptools>=68
+scikit-image>=0.22

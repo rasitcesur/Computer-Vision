@@ -1,0 +1,68 @@
+{
+  "timing_summary": [
+    {
+      "engine": "java",
+      "cases": 52,
+      "synthetic_median_ms": 200.8247,
+      "city_ms": 13973.6829,
+      "forest_ms": 17646.482300000003,
+      "glow_outdoor_ms": 7925.563249999999,
+      "parity_pairs": 0,
+      "within_one_u8": 0,
+      "max_channel_error_u8": null
+    },
+    {
+      "engine": "cpp",
+      "cases": 52,
+      "synthetic_median_ms": 138.103,
+      "city_ms": 12662.35885,
+      "forest_ms": 9899.0857,
+      "glow_outdoor_ms": 6663.93155,
+      "parity_pairs": 52,
+      "within_one_u8": 44,
+      "max_channel_error_u8": 25
+    },
+    {
+      "engine": "python",
+      "cases": 52,
+      "synthetic_median_ms": 123.91825,
+      "city_ms": 11791.02635,
+      "forest_ms": 7045.17305,
+      "glow_outdoor_ms": 5662.62465,
+      "parity_pairs": 52,
+      "within_one_u8": 44,
+      "max_channel_error_u8": 25
+    },
+    {
+      "engine": "rust",
+      "cases": 52,
+      "synthetic_median_ms": 114.64655,
+      "city_ms": 16448.2991,
+      "forest_ms": 6744.3035,
+      "glow_outdoor_ms": 5620.1316,
+      "parity_pairs": 52,
+      "within_one_u8": 44,
+      "max_channel_error_u8": 25
+    },
+    {
+      "engine": "csharp",
+      "cases": 52,
+      "synthetic_median_ms": 117.9939,
+      "city_ms": 16497.6949,
+      "forest_ms": 7806.81415,
+      "glow_outdoor_ms": 5618.214,
+      "parity_pairs": 52,
+      "within_one_u8": 44,
+      "max_channel_error_u8": 25
+    }
+  ],
+  "java_degraded_cases": 44,
+  "java_psnr_improved": 27,
+  "java_psnr_regressed": 17,
+  "java_mean_psnr_gain_db": 1.6736879325406948,
+  "java_all_synthetic_mean_delta_e00_input": 9.69155161013591,
+  "java_all_synthetic_mean_delta_e00_output": 10.363231479982323,
+  "java_all_synthetic_mean_ssim_input": 0.8641993558770261,
+  "java_all_synthetic_mean_ssim_output": 0.8729494535715898,
+  "exact_parity_pairs": 0
+}

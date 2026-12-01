@@ -1,0 +1,143 @@
+{
+  "input_mean_linear_luminance": 0.2779114842414856,
+  "output_mean_linear_luminance": 0.34731632471084595,
+  "changed_pixel_fraction": 1.0,
+  "mean_abs_rgb_change": 26.388224283854168,
+  "new_encoded_clip_channel_fraction": 0.0,
+  "encoded_clip_bit_mismatch_pixels": 0,
+  "full_encoded_clip_pixels": 0,
+  "full_encoded_clip_invalid_missed": 0,
+  "underexposed_bit_mismatch_pixels": 0,
+  "full_encoded_clip_rgb_changed": 0,
+  "validity_counts": {
+    "0": 5002,
+    "1": 0,
+    "2": 60534,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "status_bit_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 23159,
+    "7": 0
+  },
+  "unknown_validity_count": 0,
+  "map_stats": {
+    "illumination_map": {
+      "nonfinite": 0,
+      "min": 0.02241072990000248,
+      "max": 0.644736111164093,
+      "mean": 0.2686851164786219,
+      "p05": 0.0228276327252388,
+      "p95": 0.6406395435333252
+    },
+    "transmission_map": {
+      "nonfinite": 0,
+      "min": 0.9945334792137146,
+      "max": 1.0,
+      "mean": 0.9995740099866453,
+      "p05": 0.995765745639801,
+      "p95": 1.0
+    },
+    "gain_map": {
+      "nonfinite": 0,
+      "min": 1.0100358724594116,
+      "max": 3.7313032150268555,
+      "mean": 1.6159512150097726,
+      "p05": 1.0392831563949585,
+      "p95": 3.177438497543335
+    },
+    "rollback_alpha_map": {
+      "nonfinite": 0,
+      "min": 0.25,
+      "max": 1.0,
+      "mean": 0.8583403387533508,
+      "p05": 0.4497041404247284,
+      "p95": 1.0
+    }
+  },
+  "alpha_exact": null,
+  "physical_clip_channel_fraction": 0.0,
+  "physical_full_clip_pixels": 0,
+  "physical_full_clip_invalid_missed": 0,
+  "input_quality": {
+    "psnr_db": 20.43524673546644,
+    "exact_rgb_match": false,
+    "mae": 17.871744791666668,
+    "ssim": 0.9793090355725832,
+    "delta_e00_mean": 12.196690800427557,
+    "delta_e00_p95": 20.155001332012866,
+    "observable_fraction": 1.0,
+    "observable_psnr_db": 20.43524673546644,
+    "observable_delta_e00_mean": 12.196690800427557,
+    "observable_delta_e00_p95": 20.155001332012866,
+    "edge_recall_proxy": 1.0,
+    "edge_precision_proxy": 1.0,
+    "gradient_reversal_fraction": 0.0,
+    "laplacian_energy_ratio_proxy": 0.9047973155975342
+  },
+  "output_quality": {
+    "psnr_db": 19.360075172691587,
+    "exact_rgb_match": false,
+    "mae": 22.419169108072918,
+    "ssim": 0.9349315089740765,
+    "delta_e00_mean": 12.134344305844177,
+    "delta_e00_p95": 19.60802587577564,
+    "observable_fraction": 1.0,
+    "observable_psnr_db": 19.360075172691587,
+    "observable_delta_e00_mean": 12.134344305844177,
+    "observable_delta_e00_p95": 19.60802587577564,
+    "edge_recall_proxy": 0.9589905362776026,
+    "edge_precision_proxy": 0.8602635228848821,
+    "gradient_reversal_fraction": 0.0,
+    "laplacian_energy_ratio_proxy": 1.1048418283462524
+  },
+  "psnr_gain_db": -1.0751715627748517,
+  "illuminant_angular_error_deg": 7.353796346526409,
+  "contract_checks": {
+    "finite_maps": true,
+    "finite_diagnostics": true,
+    "known_validity": true,
+    "encoded_clip_bits": true,
+    "full_clipping_invalid": true,
+    "underexposed_bit": true,
+    "alpha_preserved": true,
+    "rollback_range": true,
+    "transmission_range": true,
+    "positive_gain": true
+  },
+  "contract_pass": true,
+  "quality_flags": {
+    "full_encoded_clip_changed": false,
+    "new_encoded_clipping": false,
+    "psnr_regression": true,
+    "clean_reference_changed": false
+  },
+  "estimated_sigma": 0.0001,
+  "estimated_illuminant": [
+    0.57734734,
+    0.6595848,
+    0.4812649
+  ],
+  "estimated_airlight": [
+    0.56309074,
+    0.68404114,
+    0.4944174
+  ],
+  "applied_polarizer_strength": 0.09309029,
+  "raw_output_hashes": {
+    "image": "1e7b7cd415e21acc694f5cde07866d80cc0c78e3d6eeac6e68b761ad6df07d44",
+    "illumination_map": "40ad32d61f4945cc21adaf237833922784f3650347ab1f657b294b175745445b",
+    "transmission_map": "5fb60e48262a262a0262f51b64a7404fca1c02b1b2e78eb3c172f66f6d45ba42",
+    "gain_map": "a926b0300cd39a1ac8719d0ffc1c7e5228926f9fe2cf8382ff0a9e49b20754a6",
+    "rollback_alpha_map": "4325181a01b9b45e9ac00ece7cc46849dde2d43a9aa9d3292354602448e64418",
+    "status_bitmask": "ca2af4f0782ab79d7e09b90b465920f440fa08efbdba49397a7aafef91fbefee",
+    "validity_class": "59abf3ecf851cd724a37a3d3f08db252e20e76bb7968fb6933432cd5caf36d9e"
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "version": "1.0.0",
+  "seed": 20261201,
+  "synthetic_size": [
+    256,
+    256
+  ],
+  "cases": [
+    {
+      "id": "color_chart__clean_control",
+      "kind": "clean_control",
+      "input": "dataset/synthetic/color_chart__clean_control.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__clean_control.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__illumination_gradient",
+      "kind": "illumination_gradient",
+      "input": "dataset/synthetic/color_chart__illumination_gradient.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__illumination_gradient.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__hard_shadow",
+      "kind": "hard_shadow",
+      "input": "dataset/synthetic/color_chart__hard_shadow.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__hard_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__soft_shadow",
+      "kind": "soft_shadow",
+      "input": "dataset/synthetic/color_chart__soft_shadow.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__soft_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__color_cast",
+      "kind": "color_cast",
+      "input": "dataset/synthetic/color_chart__color_cast.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__color_cast.npz",
+      "group": "synthetic",
+      "illuminant": [
+        0.72,
+        1.0,
+        0.53
+      ]
+    },
+    {
+      "id": "color_chart__mixed_illuminants",
+      "kind": "mixed_illuminants",
+      "input": "dataset/synthetic/color_chart__mixed_illuminants.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__mixed_illuminants.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__vignetting",
+      "kind": "vignetting",
+      "input": "dataset/synthetic/color_chart__vignetting.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__vignetting.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__glare_proxy",
+      "kind": "glare_proxy",
+      "input": "dataset/synthetic/color_chart__glare_proxy.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__glare_proxy.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__partial_clipping",
+      "kind": "partial_clipping",
+      "input": "dataset/synthetic/color_chart__partial_clipping.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__partial_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__full_clipping",
+      "kind": "full_clipping",
+      "input": "dataset/synthetic/color_chart__full_clipping.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__full_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__low_light_noise",
+      "kind": "low_light_noise",
+      "input": "dataset/synthetic/color_chart__low_light_noise.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__low_light_noise.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "color_chart__combined",
+      "kind": "combined",
+      "input": "dataset/synthetic/color_chart__combined.png",
+      "reference": "dataset/clean/color_chart.png",
+      "truth": "dataset/truth/color_chart__combined.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__clean_control",
+      "kind": "clean_control",
+      "input": "dataset/synthetic/geometry_black_white__clean_control.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__clean_control.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__illumination_gradient",
+      "kind": "illumination_gradient",
+      "input": "dataset/synthetic/geometry_black_white__illumination_gradient.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__illumination_gradient.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__hard_shadow",
+      "kind": "hard_shadow",
+      "input": "dataset/synthetic/geometry_black_white__hard_shadow.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__hard_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__soft_shadow",
+      "kind": "soft_shadow",
+      "input": "dataset/synthetic/geometry_black_white__soft_shadow.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__soft_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__color_cast",
+      "kind": "color_cast",
+      "input": "dataset/synthetic/geometry_black_white__color_cast.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__color_cast.npz",
+      "group": "synthetic",
+      "illuminant": [
+        0.72,
+        1.0,
+        0.53
+      ]
+    },
+    {
+      "id": "geometry_black_white__mixed_illuminants",
+      "kind": "mixed_illuminants",
+      "input": "dataset/synthetic/geometry_black_white__mixed_illuminants.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__mixed_illuminants.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__vignetting",
+      "kind": "vignetting",
+      "input": "dataset/synthetic/geometry_black_white__vignetting.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__vignetting.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__glare_proxy",
+      "kind": "glare_proxy",
+      "input": "dataset/synthetic/geometry_black_white__glare_proxy.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__glare_proxy.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__partial_clipping",
+      "kind": "partial_clipping",
+      "input": "dataset/synthetic/geometry_black_white__partial_clipping.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__partial_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__full_clipping",
+      "kind": "full_clipping",
+      "input": "dataset/synthetic/geometry_black_white__full_clipping.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__full_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__low_light_noise",
+      "kind": "low_light_noise",
+      "input": "dataset/synthetic/geometry_black_white__low_light_noise.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__low_light_noise.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "geometry_black_white__combined",
+      "kind": "combined",
+      "input": "dataset/synthetic/geometry_black_white__combined.png",
+      "reference": "dataset/clean/geometry_black_white.png",
+      "truth": "dataset/truth/geometry_black_white__combined.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__clean_control",
+      "kind": "clean_control",
+      "input": "dataset/synthetic/fine_texture__clean_control.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__clean_control.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__illumination_gradient",
+      "kind": "illumination_gradient",
+      "input": "dataset/synthetic/fine_texture__illumination_gradient.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__illumination_gradient.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__hard_shadow",
+      "kind": "hard_shadow",
+      "input": "dataset/synthetic/fine_texture__hard_shadow.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__hard_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__soft_shadow",
+      "kind": "soft_shadow",
+      "input": "dataset/synthetic/fine_texture__soft_shadow.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__soft_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__color_cast",
+      "kind": "color_cast",
+      "input": "dataset/synthetic/fine_texture__color_cast.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__color_cast.npz",
+      "group": "synthetic",
+      "illuminant": [
+        0.72,
+        1.0,
+        0.53
+      ]
+    },
+    {
+      "id": "fine_texture__mixed_illuminants",
+      "kind": "mixed_illuminants",
+      "input": "dataset/synthetic/fine_texture__mixed_illuminants.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__mixed_illuminants.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__vignetting",
+      "kind": "vignetting",
+      "input": "dataset/synthetic/fine_texture__vignetting.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__vignetting.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__glare_proxy",
+      "kind": "glare_proxy",
+      "input": "dataset/synthetic/fine_texture__glare_proxy.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__glare_proxy.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__partial_clipping",
+      "kind": "partial_clipping",
+      "input": "dataset/synthetic/fine_texture__partial_clipping.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__partial_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__full_clipping",
+      "kind": "full_clipping",
+      "input": "dataset/synthetic/fine_texture__full_clipping.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__full_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__low_light_noise",
+      "kind": "low_light_noise",
+      "input": "dataset/synthetic/fine_texture__low_light_noise.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__low_light_noise.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "fine_texture__combined",
+      "kind": "combined",
+      "input": "dataset/synthetic/fine_texture__combined.png",
+      "reference": "dataset/clean/fine_texture.png",
+      "truth": "dataset/truth/fine_texture__combined.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__clean_control",
+      "kind": "clean_control",
+      "input": "dataset/synthetic/microstructure__clean_control.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__clean_control.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__illumination_gradient",
+      "kind": "illumination_gradient",
+      "input": "dataset/synthetic/microstructure__illumination_gradient.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__illumination_gradient.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__hard_shadow",
+      "kind": "hard_shadow",
+      "input": "dataset/synthetic/microstructure__hard_shadow.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__hard_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__soft_shadow",
+      "kind": "soft_shadow",
+      "input": "dataset/synthetic/microstructure__soft_shadow.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__soft_shadow.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__color_cast",
+      "kind": "color_cast",
+      "input": "dataset/synthetic/microstructure__color_cast.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__color_cast.npz",
+      "group": "synthetic",
+      "illuminant": [
+        0.72,
+        1.0,
+        0.53
+      ]
+    },
+    {
+      "id": "microstructure__mixed_illuminants",
+      "kind": "mixed_illuminants",
+      "input": "dataset/synthetic/microstructure__mixed_illuminants.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__mixed_illuminants.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__vignetting",
+      "kind": "vignetting",
+      "input": "dataset/synthetic/microstructure__vignetting.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__vignetting.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__glare_proxy",
+      "kind": "glare_proxy",
+      "input": "dataset/synthetic/microstructure__glare_proxy.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__glare_proxy.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__partial_clipping",
+      "kind": "partial_clipping",
+      "input": "dataset/synthetic/microstructure__partial_clipping.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__partial_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__full_clipping",
+      "kind": "full_clipping",
+      "input": "dataset/synthetic/microstructure__full_clipping.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__full_clipping.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__low_light_noise",
+      "kind": "low_light_noise",
+      "input": "dataset/synthetic/microstructure__low_light_noise.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__low_light_noise.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "microstructure__combined",
+      "kind": "combined",
+      "input": "dataset/synthetic/microstructure__combined.png",
+      "reference": "dataset/clean/microstructure.png",
+      "truth": "dataset/truth/microstructure__combined.npz",
+      "group": "synthetic",
+      "illuminant": null
+    },
+    {
+      "id": "rgba_control",
+      "kind": "alpha_preservation",
+      "input": "dataset/synthetic/rgba_control.png",
+      "reference": "dataset/synthetic/rgba_control.png",
+      "group": "synthetic"
+    },
+    {
+      "id": "city",
+      "kind": "real_no_reference",
+      "input": "dataset/real/city.jpg",
+      "reference": null,
+      "group": "real"
+    },
+    {
+      "id": "forest",
+      "kind": "real_no_reference",
+      "input": "dataset/real/forest.jpg",
+      "reference": null,
+      "group": "real"
+    },
+    {
+      "id": "glow_outdoor",
+      "kind": "real_no_reference",
+      "input": "dataset/real/glow_outdoor.jpg",
+      "reference": null,
+      "group": "real"
+    }
+  ]
+}

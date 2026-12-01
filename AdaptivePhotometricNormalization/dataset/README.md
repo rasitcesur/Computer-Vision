@@ -1,0 +1,3 @@
+# Dataset
+
+Four deterministic procedural reference scenes, 48 degraded/control RGB fixtures and one RGBA control; source generator: `../generate_dataset.py`, seed 20261201. The truth NPZ files record physical clipping and underflow in the simplified synthetic model. Real photographs have no paired reference. See `real/ATTRIBUTION.md` for separate image terms. `manifest.json` preserves the original 52-case protocol. The runner reports and skips missing optional real files by default; explicitly requesting a missing case produces an error. Restore the exact local city image to reproduce all 52 cases. Do not redistribute it without confirming the license.

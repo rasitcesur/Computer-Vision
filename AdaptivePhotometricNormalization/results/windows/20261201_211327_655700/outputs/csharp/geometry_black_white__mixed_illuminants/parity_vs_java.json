@@ -1,0 +1,39 @@
+{
+  "exact_image": false,
+  "max_channel_error_u8": 1,
+  "mae_u8": 4.0690104166666664e-05,
+  "fraction_channels_gt1": 0.0,
+  "within_one_u8": true,
+  "illumination_map": {
+    "nonfinite_pairs": 0,
+    "max_abs": 6.556510925292969e-07,
+    "mae": 4.206674475426553e-08,
+    "within_atol_1e-5_rtol_1e-4": true
+  },
+  "transmission_map": {
+    "nonfinite_pairs": 0,
+    "max_abs": 5.960464477539063e-08,
+    "mae": 2.7284841053187847e-12,
+    "within_atol_1e-5_rtol_1e-4": true
+  },
+  "gain_map": {
+    "nonfinite_pairs": 0,
+    "max_abs": 2.384185791015625e-06,
+    "mae": 1.8052924133371562e-07,
+    "within_atol_1e-5_rtol_1e-4": true
+  },
+  "rollback_alpha_map": {
+    "nonfinite_pairs": 0,
+    "max_abs": 0.0,
+    "mae": 0.0,
+    "within_atol_1e-5_rtol_1e-4": true
+  },
+  "status_bitmask": {
+    "mismatched_pixels": 0,
+    "mismatch_fraction": 0.0
+  },
+  "validity_class": {
+    "mismatched_pixels": 0,
+    "mismatch_fraction": 0.0
+  }
+}

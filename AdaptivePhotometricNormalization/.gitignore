@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyd
+*.so
+*.obj
+*.o
+*.class
+*.exe
+build/
+bin/
+obj/
+*.egg-info/
+_apn.cpp
+results/APN_AllLanguages_TestResults_*/
+APN_AllLanguages_TestResults_*.zip
+
+/dataset/real/city.jpg
